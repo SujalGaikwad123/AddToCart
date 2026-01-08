@@ -65,7 +65,7 @@ const Cart = ({ cartAllProduct, setCartAllProduct }) => {
         return;
       }
 
-      const response = await fetch("http://localhost:8000/api/makepayment", {
+      const response = await fetch("https://addtocart-kxj9.onrender.com/api/makepayment", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(cartAllProduct),
